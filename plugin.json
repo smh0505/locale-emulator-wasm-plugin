@@ -1,0 +1,7 @@
+{
+  "id": "locale-emulator-wasm",
+  "name": "Locale Emulator (WASM)",
+  "version": "0.1.0",
+  "kind": "wrapper",
+  "entry": "locale_emulator_wasm_plugin.wasm"
+}
